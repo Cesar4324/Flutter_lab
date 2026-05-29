@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introducción a Flutter</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header{
+            background: #02569B;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1{
+            font-size: 40px;
+        }
+
+        nav{
+            background: #013B6B;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover{
+            color: #FFD43B;
+        }
+
+        .container{
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        section{
+            background: white;
+            margin-bottom: 25px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        section h2{
+            color: #02569B;
+            margin-bottom: 15px;
+        }
+
+        ul{
+            margin-left: 20px;
+        }
+
+        code{
+            background: #eee;
+            padding: 3px 6px;
+            border-radius: 5px;
+        }
+
+        footer{
+            background: #013B6B;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Flutter y Desarrollo Móvil</h1>
+        <p>Conceptos básicos para comenzar en Flutter</p>
+    </header>
+
+    <nav>
+        <a href="#flutter">Flutter</a>
+        <a href="#sdk">SDK</a>
+        <a href="#comandos">Comandos</a>
+        <a href="#movil">Desarrollo Móvil</a>
+        <a href="#dart">Dart</a>
+        <a href="#widgets">Widgets</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="flutter">
+            <h2>¿Qué es Flutter?</h2>
+            <p>
+                Flutter es un framework desarrollado por 
+                :contentReference[oaicite:0]{index=0}
+                que permite crear aplicaciones móviles, web y de escritorio 
+                utilizando un solo código fuente.
+            </p>
+        </section>
+
+        <section id="sdk">
+            <h2>¿Qué es un SDK?</h2>
+            <p>
+                SDK significa <b>Software Development Kit</b>. 
+                Es un conjunto de herramientas que ayudan a desarrollar aplicaciones.
+            </p>
+
+            <ul>
+                <li>Compiladores</li>
+                <li>Bibliotecas</li>
+                <li>Emuladores</li>
+                <li>Herramientas de prueba</li>
+            </ul>
+        </section>
+
+        <section id="comandos">
+            <h2>Comandos eficientes en Flutter</h2>
+
+            <p>Algunos comandos importantes son:</p>
+
+            <ul>
+                <li><code>flutter create nombre_app</code> → Crear proyecto</li>
+                <li><code>flutter run</code> → Ejecutar aplicación</li>
+                <li><code>flutter doctor</code> → Verificar instalación</li>
+                <li><code>flutter pub get</code> → Descargar dependencias</li>
+                <li><code>flutter clean</code> → Limpiar caché del proyecto</li>
+            </ul>
+        </section>
+
+        <section id="movil">
+            <h2>Desarrollo Móvil</h2>
+
+            <p>
+                El desarrollo móvil consiste en crear aplicaciones para dispositivos 
+                como teléfonos y tablets.
+            </p>
+
+            <p>
+                Flutter facilita el desarrollo multiplataforma para Android e iOS.
+            </p>
+        </section>
+
+        <section id="dart">
+            <h2>¿Qué es Dart?</h2>
+
+            <p>
+                Dart es el lenguaje de programación utilizado por Flutter.
+                Fue creado por 
+                :contentReference[oaicite:1]{index=1}
+                y es fácil de aprender para quienes conocen Java o JavaScript.
+            </p>
+        </section>
+
+        <section id="widgets">
+            <h2>Widgets en Flutter</h2>
+
+            <p>
+                En Flutter todo es un widget. Los widgets son componentes visuales 
+                que forman la interfaz de usuario.
+            </p>
+
+            <h3>StatelessWidget</h3>
+
+            <p>
+                Un <b>StatelessWidget</b> es un widget estático que no cambia su estado.
+            </p>
+
+<pre>
+class MiWidget extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Text("Hola Mundo");
+  }
+}
+</pre>
+
+            <h3>StatefulWidget</h3>
+
+            <p>
+                Un <b>StatefulWidget</b> es un widget dinámico que puede cambiar 
+                durante la ejecución.
+            </p>
+
+<pre>
+class Contador extends StatefulWidget {
+  @override
+  _ContadorState createState() => _ContadorState();
+}
+
+class _ContadorState extends State&lt;Contador&gt; {
+  int numero = 0;
+
+  @override
+  Widget build(BuildContext context) {
+    return Text("$numero");
+  }
+}
+</pre>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Proyecto HTML sobre Flutter - 2026</p>
+    </footer>
+
+</body>
+</html>
